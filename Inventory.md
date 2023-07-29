@@ -17,7 +17,7 @@ This command opens an inventory editor in-game. Any changes made to the opened i
 This editor does not update if the player should pick something up while it's opened!  
 ![](https://github.com/Conorsmine/PlayerDataManipulator/blob/master/Images/inv_open_example.png)  
 The Barrier block items are an indicator that something is wrong with this item. Either it has malformed `NBT` data or it's not a valid `material`.  
-Hovering over these items will provide some basic information, similar to the [`list`](#List) command. To get more information about the item, use the [`info`](#Info) command.
+Hovering over these items will provide some basic information, similar to the [`list`](#list) command. To get more information about the item, use the [`info`](#info) command.
 
 ## Clear
 __Usability__: ![](https://badgen.net/badge/Usable/All/green)  
@@ -43,7 +43,7 @@ This command provides more information about an item and provides the whole `NBT
 __Usability__: ![](https://badgen.net/badge/Usable/All/green)  
 __Full command__: `/pdm store <target> <inventoryPath> <slot>`  
 This command stores the `NBT` of the item at the specified slot into an external file. This file can then either be manipulated manually or used as a form of backup.  
-Best use this command with [`addStore`](#Add-Store).
+Best use this command with [`addStore`](#add-store).
 
 ## Add
 __Usability__: ![](https://badgen.net/badge/Usable/All/green)  
@@ -64,7 +64,7 @@ The `itemNBT` has to have at least the following tags:
 ## Add Store
 __Usability__: ![](https://badgen.net/badge/Usable/All/green)  
 __Full command__: `/pdm addStore <target> <inventoryPath> <iremStore>`  
-This command will add a [stored](#Store) item to the player's inventory.
+This command will add a [stored](#store) item to the player's inventory.
 
 ## Search
 __Usability__: ![](https://badgen.net/badge/Usable/All/green)  
