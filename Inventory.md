@@ -1,0 +1,74 @@
+*PDM* provides many options to deal with the player's inventory.  
+
+# Inventory Paths
+*PDM* tries to have any and all inventories accessible if need be. To achieve this, *PDM* implements a system of `Inventory paths`.  
+These are paths determined by the `NBT` structure of the player. Creating paths might be overwhelming at first, that's why *PDM* provide 3 common `Inventory paths`:
+- `inv` - The main inventory of the player
+- `ec` - The ender chest of the player
+- `baubles` - The [baubles](https://www.curseforge.com/minecraft/mc-mods/baubles) inventory used in many modpacks  
+
+To add your own custom `Inventory paths`, view the [config.yml](https://github.com/Conorsmine/PlayerDataManipulator/blob/master/src/main/resources/config.yml) under the section "inventory_paths".
+
+# Commands
+## Open
+__Usability__: ![](https://badgen.net/badge/Usable/Player/yellow)  
+__Full command__: `/pdm open <target> <inventoryPath>`  
+This command opens an inventory editor in-game. Any changes made to the opened inventory will be applied to the player.  
+This editor does not update if the player should pick something up while it's opened!  
+![](https://github.com/Conorsmine/PlayerDataManipulator/blob/master/Images/inv_open_example.png)  
+The Barrier block items are an indicator that something is wrong with this item. Either it has malformed `NBT` data or it's not a valid `material`.  
+Hovering over these items will provide some basic information, similar to the [`list`](#List) command. To get more information about the item, use the [`info`](#Info) command.
+
+## Clear
+__Usability__: ![](https://badgen.net/badge/Usable/All/green)  
+__Full command__: `/pdm clear <target> <inventoryPath>`  
+This command clears the whole inventory of the player specified. This should only be used as a last resort!
+
+## Remove
+__Usability__: ![](https://badgen.net/badge/Usable/All/green)  
+__Full command__: `/pdm remove <target> <inventoryPath> <slot>`  
+This command removes the item at the specified slot.  
+
+## List
+__Usability__: ![](https://badgen.net/badge/Usable/All/green)  
+__Full command__: `/pdm list <target> <inventoryPath>`  
+This command provides a list of all the items and very basic information about them. It is intended to quickly check for any problematic items.  
+
+## Info
+__Usability__: ![](https://badgen.net/badge/Usable/All/green)  
+__Full command__: `/pdm remove <target> <inventoryPath> <slot>`  
+This command provides more information about an item and provides the whole `NBT` of the item.
+
+## Store
+__Usability__: ![](https://badgen.net/badge/Usable/All/green)  
+__Full command__: `/pdm store <target> <inventoryPath> <slot>`  
+This command stores the `NBT` of the item at the specified slot into an external file. This file can then either be manipulated manually or used as a form of backup.  
+Best use this command with [`addStore`](#Add-Store).
+
+## Add
+__Usability__: ![](https://badgen.net/badge/Usable/All/green)  
+__Full command__: `/pdm add <target> <inventoryPath> <itemID> [data] [count]`
+This command functions much like the vanilla `/give` command; However you can add an item to a specific inventory.  
+`data` and `count` are optional arguments; `data` will default to `0` and `count` defaults to `1`.  
+
+## Add NBT
+__Usability__: ![](https://badgen.net/badge/Usable/All/green)  
+__Full command__: `/pdm addNBT <target> <inventoryPath> <itemNBT>`
+This command provides the option to add an item to the player's inventory and for you to write the NBT of the item yourself.  
+E.g. of an `itemNBT` value: `{id:"minecraft:stone",Count:5,Damage:0}`  
+The `itemNBT` has to have at least the following tags:
+- `id` - item id of the item you want to add
+- `Damage` - The durability of the item
+- `Count` - The amount of the item
+
+## Add Store
+__Usability__: ![](https://badgen.net/badge/Usable/All/green)  
+__Full command__: `/pdm addStore <target> <inventoryPath> <iremStore>`  
+This command will add a [stored](#Store) item to the player's inventory.
+
+## Search
+__Usability__: ![](https://badgen.net/badge/Usable/All/green)  
+__Full command__: `/pdm search <itemID> [data]`  
+This command will search in all inventories of all players for items matching the `itemID`.  
+If a `data` value is specified, it will also try to match that.  
+The command then returns a list of players and `inventory paths` that contain the specified item.
