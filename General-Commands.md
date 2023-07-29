@@ -1,11 +1,12 @@
 A more in-depth explanation of the available commands.  
 
 ## Help
-#### Usability: ![](https://badgen.net/badge/Usable/All/green)
-#### Full command: `/pdm` or `/pdm help`
+__Usability__: ![](https://badgen.net/badge/Usable/All/green)  
+__Full command__: `/pdm` or `/pdm help`  
 The `help` command will catch any *invalid* commands and provides a short list of all available commands.
 
-## Error Report ![](https://badgen.net/badge/Usable/All/green?scale=1.0.5)
-#### Full command: `/pdm errorReport <error> <data>`
+## Error Report
+__Usability__: ![](https://badgen.net/badge/Usable/All/green)  
+__Full command__: `/pdm errorReport <error> <data>`  
 The `errorReport` command is not intended to be used, except when explicitly told to. Therefore it does not appear in the list provided by the [`help`](##Help) command.  
 It's supposed to be a way to easily capture the state of the plugin and provide the user with an easy way to report an issue whilst still providing sufficient information.
