@@ -1,4 +1,5 @@
 *PDM* provides many options to deal with the player's inventory.  
+Moreover, all commands listed can also be used on __offline__ Players!
 
 # Inventory Paths
 *PDM* tries to have any and all inventories accessible if need be. To achieve this, *PDM* implements a system of `Inventory paths`.  
