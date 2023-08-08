@@ -54,7 +54,7 @@ So following the first step again, it should look something like this:
 ┗━━ Inventory            (List)
     ┗━━ [0]              (Compound)
 ```
-It might be hard to see why "[0]" is a `Compound`, but looking back at the original [`NBT`](#nbt-structure)
+It might be hard to see why "[0]" is a `Compound`, but looking back at the original [`NBT`](#nbt-example)
 you can see, that the "Inventories" `List` contains the following `NBT`:  
 `{"Slot": 4b, "id": "minecraft:diamond", "Count": 100b, "Damage": 0s}`, which is a `Compound`.  
 
@@ -71,14 +71,13 @@ Now we follow the first step again and get the following:
          ┣━━ Count       (Primitive)
          ┗━━ Damage      (Primitive)
 ```
-That is it, we have now turned the [`NBT`](
-#nbt-structure) into a tree-like graph.
+That is it, we have now turned the [`NBT`](#nbt-example) into a tree-like graph.
 
 # *PDM* Inventory Path Syntax
 Now that we have entangled the `NBT` into something more readable we can start finding the data you want!  
   
 *PDM* `Inventory Paths` should always "point" towards where the item `NBT Compound` is! Not the item "id"!  
-However, there is no need to specify every index of an inventory; E.g. the [`NBT`](#nbt-structure) we converted into a tree-like graph, it would be very annoying, sometimes even impossible, to create a path to every item `NBT Compound`.  
+However, there is no need to specify every index of an inventory; E.g. the [`NBT`](#nbt-example) we converted into a tree-like graph, it would be very annoying, sometimes even impossible, to create a path to every item `NBT Compound`.  
 That is why you can "point" towards where all the items `NBT Compounds` are stored.  
 
 Long story short, create `Inventory Paths` to the "container" with all the item `NBT Compounds` in it, instead of every item `NBT Compound` individually.
