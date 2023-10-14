@@ -14,13 +14,13 @@ Please take a look at all the commands and their uses.
 - [`apply`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Web-Editor#apply-command) - Will be used to *apply* the changes made in the web editor.
 
 ### Inventory
-- [`open`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory#open) - Provides an in-game inventory editor.
-- [`clear`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory#clear) - Clears the player's inventory.
-- [`remove`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory#remove) - Removes a specific item from the player's inventory.
-- [`list`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory#list) - Provides a list of the items in the player's inventory.
-- [`info`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory#info) - Provides more detailed information about a single item.
-- [`store`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory#store) - Stores the NBT of an item from the player's inventory for later use.
-- [`add`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory#add) - Adds an item to the player's inventory.
-- [`addNBT`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory#add-nbt) - Adds an item to the player's inventory, as specified via the provided NBT.
-- [`addStore`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory#add-store) - Adds an item to the player's inventory, which is stored in a *store* file.
-- [`search`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory#search) - Search through all player's inventories looking for a specific item.
+- [`open`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory-Commands#open) - Provides an in-game inventory editor.
+- [`clear`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory-Commands#clear) - Clears the player's inventory.
+- [`remove`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory-Commands#remove) - Removes a specific item from the player's inventory.
+- [`list`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory-Commands#list) - Provides a list of the items in the player's inventory.
+- [`info`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory-Commands#info) - Provides more detailed information about a single item.
+- [`store`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory-Commands#store) - Stores the NBT of an item from the player's inventory for later use.
+- [`add`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory-Commands#add) - Adds an item to the player's inventory.
+- [`addNBT`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory-Commands#add-nbt) - Adds an item to the player's inventory, as specified via the provided NBT.
+- [`addStore`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory-Commands#add-store) - Adds an item to the player's inventory, which is stored in a *store* file.
+- [`search`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory-Commands#search) - Search through all player's inventories looking for a specific item.
