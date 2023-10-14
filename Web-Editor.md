@@ -7,6 +7,12 @@ __Permission__: `pdm.web.editor`
 The command provides a link to a website, e.g. http://\<IP\>:\<port\>/editor?id=\<random uuid\>.  
 The UUID in the link is random and not connected to the player!
 
+## Apply Command
+__Usability__: ![](https://badgen.net/badge/Usable/All/green)  
+__Full command__: `/pdm apply <cmdCode>`  
+__Permission__: `pdm.web.apply`  
+This command applies the changes made in the web editor too the server.
+
 ## Web Editor
 After using the [`editor`](#Web-Editor-Command) command to gain access to an editor you will be greeted with something, which should roughly look like this:  
 ![](https://github.com/Conorsmine/PlayerDataManipulator/blob/master/Images/editor_example.png)  
