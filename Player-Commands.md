@@ -17,5 +17,5 @@ This command teleports the player to the designated location.
 ## Teleport Here
 __Usability__: ![](https://badgen.net/badge/Usable/Player/yellow)  
 __Full command__: `/pdm open <target> <inventoryPath>`  
-__Permission__: `pdm.teleport.here` 
+__Permission__: `pdm.teleport.here`  
 Teleports the player to the position and world of the command executor. 
