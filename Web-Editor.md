@@ -3,6 +3,7 @@ This section will give a short overview of the web editor provided by the plugin
 ## Web Editor Command
 __Usability__: ![](https://badgen.net/badge/Usable/All/green)  
 __Full command__: `/pdm editor <target>`  
+__Permission__: `pdm.web.editor`  
 The command provides a link to a website, e.g. http://\<IP\>:\<port\>/editor?id=\<random uuid\>.  
 The UUID in the link is random and not connected to the player!
 
