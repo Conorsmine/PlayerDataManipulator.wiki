@@ -24,3 +24,8 @@ Please take a look at all the commands and their uses.
 - [`addNBT`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory-Commands#add-nbt) - Adds an item to the player's inventory, as specified via the provided NBT.
 - [`addStore`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory-Commands#add-store) - Adds an item to the player's inventory, which is stored in a *store* file.
 - [`search`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory-Commands#search) - Search through all player's inventories looking for a specific item.
+
+### Player
+- [`where`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Player-Commands#where) - Provides information about the whereabouts of the player.
+- [`tp`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Player-Commands#teleport) - Teleports the player to a specified location.
+- [`tphere`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Player-Commands#teleport-here) - Teleports the player to your location.
