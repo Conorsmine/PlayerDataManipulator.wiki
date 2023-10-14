@@ -11,7 +11,7 @@ Please take a look at all the commands and their uses.
 
 ### Web Editor
 - [`editor`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Web-Editor#web-editor-command) - Provides a Web editor for manipulating the player's data.
-- `apply` - Will be used to *apply* the changes made in the web editor.
+- [`apply`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Web-Editor#apply-command) - Will be used to *apply* the changes made in the web editor.
 
 ### Inventory
 - [`open`](https://github.com/Conorsmine/PlayerDataManipulator/wiki/Inventory#open) - Provides an in-game inventory editor.
